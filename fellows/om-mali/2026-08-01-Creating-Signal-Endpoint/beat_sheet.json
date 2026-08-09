@@ -22,9 +22,9 @@
     "fit": "pad",
     "note": "Narration confirmed by human 2026-08-01; B03/B04 split from one corrected paragraph (raw payload half, then output-table half); B05 corrected close. Revision 2: inserted a new B00 executive-summary beat (\"Hi, I'm Om Mali...\") so the video opens with the personal intro before the project description; all beats renumbered B01-B06 (was B00-B05), matching the same change made to the Building-Buzz-Tracker_Dashboard video. Human-confirmed style (no dashes/hyphens), 2026-08-01. Revision 3: B00 narration corrected from \"weeks ten through twelve\" to \"week nine\" per author correction; metadata.purpose updated to match; recompiled, 2026-08-01.",
     "total_estimated_duration_seconds": 138,
-    "resolution_note": "Delivered master is downscaled to 2560x1440 (not the pipeline's default 4K) per explicit request to save space; this is a one-off external delivery, not the repo's canonical series.",
+    "resolution_note": "Delivered master rescaled back to the pipeline's default 3840x2160 (4K) per explicit request, 2026-08-04; previously downscaled to 2560x1440 to save space (2026-08-01) — rebuilt from source beats, not upscaled from that 1440p file.",
     "build": {
-      "at": "2026-08-01T19:28:46",
+      "at": "2026-08-04T19:12:00",
       "cut": "master",
       "filled": 7,
       "of": 7,
@@ -64,7 +64,7 @@
         "status": "VIDEO",
         "src": "media\\B00.mp4",
         "filled_by": "media",
-        "at": "2026-08-01T19:28:46"
+        "at": "2026-08-04T19:12:00"
       }
     },
     {
@@ -98,7 +98,7 @@
         "status": "VIDEO",
         "src": "media\\B01.mp4",
         "filled_by": "media",
-        "at": "2026-08-01T19:28:46"
+        "at": "2026-08-04T19:12:00"
       }
     },
     {
@@ -119,7 +119,7 @@
         "status": "STILL",
         "src": "media\\B02.png",
         "filled_by": "still",
-        "at": "2026-08-01T19:28:46"
+        "at": "2026-08-04T19:12:00"
       }
     },
     {
@@ -140,7 +140,7 @@
         "status": "STILL",
         "src": "media\\B03.png",
         "filled_by": "still",
-        "at": "2026-08-01T19:28:46"
+        "at": "2026-08-04T19:12:00"
       }
     },
     {
@@ -161,7 +161,7 @@
         "status": "STILL",
         "src": "media\\B04.png",
         "filled_by": "still",
-        "at": "2026-08-01T19:28:46"
+        "at": "2026-08-04T19:12:00"
       }
     },
     {
@@ -182,7 +182,7 @@
         "status": "STILL",
         "src": "media\\B05.png",
         "filled_by": "still",
-        "at": "2026-08-01T19:28:46"
+        "at": "2026-08-04T19:12:00"
       }
     },
     {
@@ -203,7 +203,7 @@
         "status": "STILL",
         "src": "media\\B06.png",
         "filled_by": "still",
-        "at": "2026-08-01T19:28:46"
+        "at": "2026-08-04T19:12:00"
       }
     }
   ]

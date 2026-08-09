@@ -16,7 +16,7 @@ actual, already-recorded choice, not an unconfirmed guess).
 
 # Om Mali
 
-This folder organizes **1 video project** built around beat sheets. Each project README explains
+This folder organizes **3 video projects** built around beat sheets. Each project README explains
 the subject, supplies research and fact-check prompts, and documents the free local rebuild
 workflow.
 
@@ -37,5 +37,7 @@ decides whether anything is published.
 ## Projects in this folder
 
 - [2026 07 27 Building Buzz Tracker Dashboard](./2026-07-27-Building-Buzz-Tracker_Dashboard/)
+- [2026 08 01 Creating Signal Endpoint](./2026-08-01-Creating-Signal-Endpoint/)
+- [2026 08 08 Verifying Private AI Valuations](./2026-08-08-Verifying-Private-AI-Valuations/) — *beat sheet drafted, not built; narration not yet author-confirmed*
 
 <!-- END BRUTALIST REBUILD GUIDE -->

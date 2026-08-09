@@ -1,0 +1,554 @@
+{
+  "metadata": {
+    "slug": "gravitational-wave-detection",
+    "title": "Gravitational Wave Detection: Knowing the Noise by Name",
+    "topic": "AI IN ASTRONOMY & SPACE SCIENCE",
+    "purpose": "Weekly STEM explainer Ep.03: LIGO's Gravity Spy glitch classifier, the trained CNN plus citizen-science system that sorts an overwhelming, constantly shifting catalog of instrumental noise so a small human team can spend its attention on genuinely ambiguous cases. Cold open is GW170817's real near miss (August 17 2017): a stray instrumental glitch struck the Livingston detector about 1.1s before the merger, forcing the first public alert to rely on the Hanford detector alone, followed 1.7s later by an independent Fermi gamma ray burst detection and a 70+ observatory electromagnetic follow up. Source: weekly_stem_videos/topics/astronomy/03-gravitational-wave-detection/ (SCRIPT.md, SHOTLIST.md, FACTCHECK.md, VISUAL-ASSETS.md), all human-approved before this build. Authored and built 2026-08-08.",
+    "voice_kokoro": "af_heart",
+    "clock": "narration (Kokoro af_heart) - durations to be MEASURED from actual audio, not estimates, once generate_audio_kokoro.py runs.",
+    "aspect_ratio": "16:9",
+    "style_preset": "vox-editorial",
+    "isotype_mark": "square",
+    "accents": {
+      "data": [
+        "#1F6F5C",
+        "#BF3339"
+      ],
+      "annotation": "#BF3339",
+      "highlighter": "#F5D061"
+    },
+    "ground": "#F3EBDD",
+    "color_semantics": "TEAL = signal/real gravitational wave/confirmed detection; CRIMSON = noise/glitch/false-positive/impostor; never swapped mid-film",
+    "fit": "pad",
+    "note": "New project, Ep.03 of the AI in Astronomy & Space Science series, built 2026-08-08 from the pre-approved planning docs in weekly_stem_videos/topics/astronomy/03-gravitational-wave-detection/. Two real-archive STILL beats (B02, B05), both LIGO/Virgo press images downloaded directly from ligo.caltech.edu with .source.txt provenance sidecars in media/ (see VISUAL-ASSETS.md) - Caltech/MIT/LIGO Lab (B02) and LIGO-Virgo (B05). Every other beat is an original Manim diagram or Remotion SlateCard; zero paid generation (see FACTCHECK.md money status). Palette/accents match Ep.01 (ai-vs-the-data-deluge) and Ep.02 (exoplanet-hunting) for series consistency.",
+    "total_estimated_duration_seconds": 134.77,
+    "build": {
+      "at": "2026-08-08T19:26:37",
+      "cut": "master",
+      "filled": 20,
+      "of": 20,
+      "slates": [],
+      "skin_warnings": []
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "B01",
+      "t_start": 0.0,
+      "estimated_duration_s": 11.28,
+      "narration_text": "Hi, my name is Om Mali, and this video is about how LIGO trained an AI to spot glitches that look just like a real gravitational wave.",
+      "shot": {
+        "type": "CARD",
+        "source": "own",
+        "motion": "hold",
+        "remotion": {
+          "pattern": "SlateCard",
+          "provenance": "proven-core/SlateCard",
+          "version": "1",
+          "props": {
+            "eyebrow": "WELCOME",
+            "headline": "Hi, my name is Om Mali.",
+            "topic": "GRAVITATIONAL WAVE DETECTION"
+          },
+          "rendered": {
+            "out": "media/B01.mp4",
+            "at": "2026-08-08T19:20:00"
+          }
+        },
+        "note": "Presenter self-introduction / executive-summary card. WELCOME eyebrow, matches series convention (Ep.01/Ep.02). Not a factual claim beat, see FACTCHECK.md."
+      },
+      "act": "COLD OPEN",
+      "audio_file": "mp3/beat-B01.mp3",
+      "actual_duration_s": 9.22,
+      "build": {
+        "status": "VIDEO",
+        "src": "media\\B01.mp4",
+        "filled_by": "remotion:SlateCard",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B02",
+      "t_start": 9.22,
+      "estimated_duration_s": 9.36,
+      "narration_text": "In 2017, LIGO caught a real neutron star merger. A stray instrument glitch hit the Livingston detector at almost the same instant.",
+      "shot": {
+        "type": "STILL",
+        "source": "archive",
+        "motion": "kenburns",
+        "note": "COLD OPEN. LIGO Livingston aerial photo (Caltech/MIT/LIGO Lab), dated May 19, 2015, establishes the real detector site named in the narration. See VISUAL-ASSETS.md and media/B02.source.txt."
+      },
+      "act": "COLD OPEN",
+      "audio_file": "mp3/beat-B02.mp3",
+      "actual_duration_s": 9.75,
+      "build": {
+        "status": "STILL",
+        "src": "media\\B02.jpg",
+        "filled_by": "still",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B03",
+      "t_start": 18.97,
+      "estimated_duration_s": 7.82,
+      "narration_text": "The glitch blocked Livingston's data from the automated search, so the first alert relied on just one detector.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "Two parallel data-stream lanes (Hanford, Livingston); the Livingston lane greys out at the glitch moment, only the Hanford lane continues to the alert icon."
+      },
+      "act": "COLD OPEN",
+      "audio_file": "mp3/beat-B03.mp3",
+      "actual_duration_s": 6.51,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B03.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B04",
+      "t_start": 25.48,
+      "estimated_duration_s": 7.82,
+      "narration_text": "The same merger produced a gamma ray burst, detected just 1.7 seconds later. Astronomers had to move fast.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "Timeline animation: one spike (gravitational wave), a second spike 1.7s later (gamma ray burst), clock ticking."
+      },
+      "act": "COLD OPEN",
+      "audio_file": "mp3/beat-B04.mp3",
+      "actual_duration_s": 7.45,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B04.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B05",
+      "t_start": 32.93,
+      "estimated_duration_s": 7.05,
+      "narration_text": "More than seventy observatories on every continent raced to catch the fading afterglow before it disappeared.",
+      "shot": {
+        "type": "STILL",
+        "source": "archive",
+        "motion": "kenburns",
+        "note": "LIGO/Virgo GW+EM Observatories Map, published October 16 2017, depicts the real ~70-observatory GW170817 follow-up campaign. See VISUAL-ASSETS.md and media/B05.source.txt."
+      },
+      "act": "COLD OPEN",
+      "audio_file": "mp3/beat-B05.mp3",
+      "actual_duration_s": 6.38,
+      "build": {
+        "status": "STILL",
+        "src": "media\\B05.jpg",
+        "filled_by": "still",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B06",
+      "t_start": 39.31,
+      "estimated_duration_s": 7.44,
+      "narration_text": "So how do you trust a gravitational wave signal when a noise glitch can look exactly the same?",
+      "shot": {
+        "type": "CARD",
+        "source": "own",
+        "motion": "hold",
+        "remotion": {
+          "pattern": "SlateCard",
+          "provenance": "proven-core/SlateCard",
+          "version": "1",
+          "props": {
+            "eyebrow": "THE QUESTION",
+            "headline": "How do you trust a signal when noise can look the same?",
+            "topic": "GRAVITATIONAL WAVE DETECTION"
+          },
+          "rendered": {
+            "out": "media/B06.mp4",
+            "at": "2026-08-08T19:20:00"
+          }
+        },
+        "note": "THE QUESTION title card."
+      },
+      "act": "THE QUESTION",
+      "audio_file": "mp3/beat-B06.mp3",
+      "actual_duration_s": 5.4,
+      "build": {
+        "status": "VIDEO",
+        "src": "media\\B06.mp4",
+        "filled_by": "remotion:SlateCard",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B07",
+      "t_start": 44.71,
+      "estimated_duration_s": 7.44,
+      "narration_text": "In LIGO's very first observing run, instruments logged roughly 1 million noise glitches in just 51 days.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "Counter animation climbing toward 1,000,000 across a short calendar bar (51 days marked)."
+      },
+      "act": "THE PROBLEM",
+      "audio_file": "mp3/beat-B07.mp3",
+      "actual_duration_s": 7.13,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B07.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B08",
+      "t_start": 51.84,
+      "estimated_duration_s": 7.82,
+      "narration_text": "Real signals are rare by comparison. One glitch type, called a blip, mimics a black hole merger's shape.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "Side-by-side spectrogram shapes: a real chirp signal next to a blip glitch, visually near-identical."
+      },
+      "act": "THE PROBLEM",
+      "audio_file": "mp3/beat-B08.mp3",
+      "actual_duration_s": 6.61,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B08.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B09",
+      "t_start": 58.45,
+      "estimated_duration_s": 7.05,
+      "narration_text": "Blips alone show up about twice an hour in the data. Sorting those by hand never scaled.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "Ticking blip-occurrence counter next to a small, overwhelmed human-icon vetting queue."
+      },
+      "act": "THE PROBLEM",
+      "audio_file": "mp3/beat-B09.mp3",
+      "actual_duration_s": 5.23,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B09.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B10",
+      "t_start": 63.68,
+      "estimated_duration_s": 7.44,
+      "narration_text": "In 2016, LIGO launched Gravity Spy, a project pairing a neural network with thousands of citizen scientists.",
+      "shot": {
+        "type": "CARD",
+        "source": "own",
+        "motion": "hold",
+        "remotion": {
+          "pattern": "SlateCard",
+          "provenance": "proven-core/SlateCard",
+          "version": "1",
+          "props": {
+            "eyebrow": "THE TURN",
+            "headline": "2016: Gravity Spy pairs a network with citizen scientists.",
+            "topic": "GRAVITATIONAL WAVE DETECTION"
+          },
+          "rendered": {
+            "out": "media/B10.mp4",
+            "at": "2026-08-08T19:20:00"
+          }
+        },
+        "note": "THE TURN name/project card, text only."
+      },
+      "act": "THE TURN",
+      "audio_file": "mp3/beat-B10.mp3",
+      "actual_duration_s": 7.81,
+      "build": {
+        "status": "VIDEO",
+        "src": "media\\B10.mp4",
+        "filled_by": "remotion:SlateCard",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B11",
+      "t_start": 71.49,
+      "estimated_duration_s": 6.67,
+      "narration_text": "Each glitch becomes a picture, a spectrogram, shown at four different time windows at once.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "One glitch event rendered as four side-by-side spectrogram tiles at different time scales (roughly 0.25s, 0.5s, 1s, 2s)."
+      },
+      "act": "THE TURN",
+      "audio_file": "mp3/beat-B11.mp3",
+      "actual_duration_s": 5.44,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B11.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B12",
+      "t_start": 76.93,
+      "estimated_duration_s": 6.28,
+      "narration_text": "Volunteers sort those pictures into named shapes, like Blip, Koi Fish, or Scattered Light.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "Sorting-UI style grid: glitch spectrogram tiles dragging into labeled bins."
+      },
+      "act": "THE TURN",
+      "audio_file": "mp3/beat-B12.mp3",
+      "actual_duration_s": 5.31,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B12.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B13",
+      "t_start": 82.24,
+      "estimated_duration_s": 6.67,
+      "narration_text": "A convolutional neural network trains on those same labeled pictures, learning to sort new glitches instantly.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "Network diagram ingesting the labeled spectrogram tiles, outputting a class label."
+      },
+      "act": "THE TURN",
+      "audio_file": "mp3/beat-B13.mp3",
+      "actual_duration_s": 6.81,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B13.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B14",
+      "t_start": 89.05,
+      "estimated_duration_s": 7.82,
+      "narration_text": "The two work together. The network sorts the bulk automatically, and humans step in for the hardest cases.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "Synthesis diagram: network handles a wide automatic stream, a narrow branch of ambiguous cases routes to a human icon."
+      },
+      "act": "THE TURN",
+      "audio_file": "mp3/beat-B14.mp3",
+      "actual_duration_s": 6.14,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B14.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B15",
+      "t_start": 95.19,
+      "estimated_duration_s": 7.44,
+      "narration_text": "Trained this way, the classifier sorts glitches into the correct shape about 97 percent of the time.",
+      "shot": {
+        "type": "CARD",
+        "source": "own",
+        "motion": "hold",
+        "remotion": {
+          "pattern": "SlateCard",
+          "provenance": "proven-core/SlateCard",
+          "version": "1",
+          "props": {
+            "eyebrow": "THE RESULT",
+            "headline": "97% accuracy sorting glitches into the correct shape.",
+            "topic": "GRAVITATIONAL WAVE DETECTION"
+          },
+          "rendered": {
+            "out": "media/B15.mp4",
+            "at": "2026-08-08T19:20:00"
+          }
+        },
+        "note": "Stat overlay: 97% accuracy."
+      },
+      "act": "THE RESULT",
+      "audio_file": "mp3/beat-B15.mp3",
+      "actual_duration_s": 6.25,
+      "build": {
+        "status": "VIDEO",
+        "src": "media\\B15.mp4",
+        "filled_by": "remotion:SlateCard",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B16",
+      "t_start": 101.44,
+      "estimated_duration_s": 6.28,
+      "narration_text": "Volunteers even spotted a brand new glitch shape on their own, nicknamed Paired Doves.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "Highlight one new, previously unlabeled tile among the sorted grid, tagged new."
+      },
+      "act": "THE RESULT",
+      "audio_file": "mp3/beat-B16.mp3",
+      "actual_duration_s": 5.08,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B16.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B17",
+      "t_start": 106.52,
+      "estimated_duration_s": 5.9,
+      "narration_text": "That discovery sent LIGO scientists looking for the glitch's cause inside the detector.",
+      "shot": {
+        "type": "CARD",
+        "source": "own",
+        "motion": "hold",
+        "remotion": {
+          "pattern": "SlateCard",
+          "provenance": "proven-core/SlateCard",
+          "version": "1",
+          "props": {
+            "eyebrow": "THE RESULT",
+            "headline": "That discovery sent scientists looking for its cause.",
+            "topic": "GRAVITATIONAL WAVE DETECTION"
+          },
+          "rendered": {
+            "out": "media/B17.mp4",
+            "at": "2026-08-08T19:20:00"
+          }
+        },
+        "note": "Text card, simple."
+      },
+      "act": "THE RESULT",
+      "audio_file": "mp3/beat-B17.mp3",
+      "actual_duration_s": 5.55,
+      "build": {
+        "status": "VIDEO",
+        "src": "media\\B17.mp4",
+        "filled_by": "remotion:SlateCard",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B18",
+      "t_start": 112.07,
+      "estimated_duration_s": 7.44,
+      "narration_text": "By the third observing run, the system had sorted well over 600,000 labeled glitches across both detectors.",
+      "shot": {
+        "type": "CARD",
+        "source": "own",
+        "motion": "hold",
+        "remotion": {
+          "pattern": "SlateCard",
+          "provenance": "proven-core/SlateCard",
+          "version": "1",
+          "props": {
+            "eyebrow": "SCALING UP",
+            "headline": "600,000+ glitches classified by the third observing run.",
+            "topic": "GRAVITATIONAL WAVE DETECTION"
+          },
+          "rendered": {
+            "out": "media/B18.mp4",
+            "at": "2026-08-08T19:20:00"
+          }
+        },
+        "note": "Stat overlay: 600,000+ glitches classified."
+      },
+      "act": "SCALING UP",
+      "audio_file": "mp3/beat-B18.mp3",
+      "actual_duration_s": 7.32,
+      "build": {
+        "status": "VIDEO",
+        "src": "media\\B18.mp4",
+        "filled_by": "remotion:SlateCard",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B19",
+      "t_start": 119.39,
+      "estimated_duration_s": 9.75,
+      "narration_text": "That same challenge, an instrument glitch tangled up with real data, is exactly the pattern Gravity Spy is built to catch at scale.",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "motion": "drawon",
+        "note": "Callback visual: the cold-open glitch/signal overlap from beat 2/3, now shown flowing into the sorting pipeline from beats 11 to 14."
+      },
+      "act": "CALLBACK",
+      "audio_file": "mp3/beat-B19.mp3",
+      "actual_duration_s": 7.85,
+      "build": {
+        "status": "MANIM",
+        "src": "manim\\B19.mp4",
+        "filled_by": "manim",
+        "at": "2026-08-08T19:26:37"
+      }
+    },
+    {
+      "beat_id": "B20",
+      "t_start": 127.24,
+      "estimated_duration_s": 8.59,
+      "narration_text": "A gravitational wave signal is only useful once scientists can trust it. That trust starts with knowing the noise by name.",
+      "shot": {
+        "type": "CARD",
+        "source": "own",
+        "motion": "hold",
+        "remotion": {
+          "pattern": "SlateCard",
+          "provenance": "proven-core/SlateCard",
+          "version": "1",
+          "props": {
+            "eyebrow": "TAKEAWAY",
+            "headline": "Trust starts with knowing the noise by name.",
+            "topic": "GRAVITATIONAL WAVE DETECTION"
+          },
+          "rendered": {
+            "out": "media/B20.mp4",
+            "at": "2026-08-08T19:20:00"
+          }
+        },
+        "note": "Closing title/text card."
+      },
+      "act": "TAKEAWAY",
+      "audio_file": "mp3/beat-B20.mp3",
+      "actual_duration_s": 7.53,
+      "build": {
+        "status": "VIDEO",
+        "src": "media\\B20.mp4",
+        "filled_by": "remotion:SlateCard",
+        "at": "2026-08-08T19:26:37"
+      }
+    }
+  ]
+}
