@@ -1,6 +1,0 @@
-URL: https://www.ligo.caltech.edu/image/ligo20171016e
-Direct download (huge JPG): https://www.ligo.caltech.edu/system/avm_image_sqls/binaries/97/huge/GW_EM_Observatories_Map__CREDIT__LIGO-Virgo.jpg?1508107490
-License: LIGO/Virgo press image, free use with credit
-Credit: LIGO-Virgo
-Image: "GW+EM Observatories Map" — map of the ~70 observatories that participated in the GW170817 electromagnetic follow-up campaign, published October 16, 2017 (image ID ligo20171016e)
-Downloaded: 2026-08-08

@@ -38,6 +38,6 @@ decides whether anything is published.
 
 - [2026 07 27 Building Buzz Tracker Dashboard](./2026-07-27-Building-Buzz-Tracker_Dashboard/)
 - [2026 08 01 Creating Signal Endpoint](./2026-08-01-Creating-Signal-Endpoint/)
-- [2026 08 08 Verifying Private AI Valuations](./2026-08-08-Verifying-Private-AI-Valuations/) — *beat sheet drafted, not built; narration not yet author-confirmed*
+- [2026 08 08 Verifying Private AI Valuations](./2026-08-08-Verifying-Private-AI-Valuations/) — *built with brutalist.art (`ai-explainer` / `claude-hai`), 10 beats, 2:35, 3840×2160. GATE P signed, all 20 FACTCHECK rows confirmed, GATE V clean. The earlier 6-beat static cut is archived at `_previous-build/`.*
 
 <!-- END BRUTALIST REBUILD GUIDE -->

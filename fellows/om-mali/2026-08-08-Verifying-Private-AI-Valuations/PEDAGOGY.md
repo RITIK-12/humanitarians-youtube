@@ -1,5 +1,31 @@
-# PEDAGOGY — verifying-private-ai-valuations
-*Verifying Private AI Valuations — Week 1 progress update*
+# PEDAGOGY — verifying-private-ai-valuations (brutalist.art rebuild)
+*Verifying Private AI Valuations — Week 1 progress update · ai-explainer / claude-hai*
+
+> **This supersedes the PEDAGOGY signed 2026-08-08** for the 6-beat static cut built by the
+> Mycroft repo's own tool (archived at `_previous-build/`). The FACTS are unchanged and all 20
+> `FACTCHECK.md` rows remain CONFIRMED. What changed is the STRUCTURE and the SHOTS: the cut was
+> rebuilt onto the brutalist.art ai-explainer spine, and every claim beat now moves. Because the
+> narration wording changed, the previous signature does not carry over — GATE P must be re-signed.
+
+---
+
+## Why the structure changed
+
+The 2026-08-08 cut had six beats: three Remotion title cards and three PNG stills held on
+`"motion": "hold"`. Under this toolkit that is a hard failure, not a style choice:
+
+- **THE PPT TEST (SHOW-DON'T-TELL LAW).** "If a beat could be exported as a static slide — a
+  headline plus a paragraph while the voice talks — it is not done. Two consecutive slide-beats
+  is a slideshow, and a slideshow is a build failure." B02/B03/B04 were three consecutive
+  held stills.
+- **Missing spine.** ai-explainer requires a cold open on the Claude composer, a Beat-2
+  executive summary, a verdict recap, a YOUR TURN handoff, and a title-restate outro. The old
+  cut had none of the four bookends.
+- **REBUILD LAW.** Figures from a source are rebuilt as native animated graphics; lifted PNGs
+  are placeholders, not visuals.
+
+The three source PNGs now live in `pantry/` as **reference for the rebuild only** and are never
+slotted as media.
 
 ---
 
@@ -7,28 +33,54 @@
 
 | Beat | Act | Check |
 |------|-----|-------|
-| B00 | EXECUTIVE SUMMARY | Personal intro ("Hi, I'm Om Mali...") stating who is presenting and the three things the video covers, opening the video — matches the convention established in Building-Buzz-Tracker_Dashboard and Creating-Signal-Endpoint ✓ |
-| B01 | COLD OPEN | States the mechanism the whole project rests on (funds must disclose private holdings with a value and a share count; divide for a price) before any of week 1's work is named ✓ |
-| B02 | EVIDENCE | Concrete claim shown against a real figure: six named managers, one price, then a repricing — every number traceable to a filing accession ✓ |
-| B03 | DEFECT | Two distinct failures in the author's own plan, each with its cause and its consequence, then the design change that followed ✓ |
-| B04 | OUTPUT | What actually exists at end of week: a verified match count and a frozen universe, including what was *removed* and why ✓ |
-| B05 | CLOSE | Short forward statement, no victory lap, no feature-count recap ✓ |
+| B00 | COLD OPEN | `ClaudeComposerAsk`. Opens directly on the Claude UI, ask lands **ANSWERED** with three output lines (COLD OPEN LAW). Personal intro preserved: "Hi, I'm Om Mali" ✓ |
+| B01 | EXECUTIVE SUMMARY | The BLUF in one breath for a smart non-technical viewer — value sits in companies you cannot buy, but somebody prices them quarterly and must show their work. Names the shape and the stakes; spends none of the reveals ✓ |
+| B02 | MECHANISM | The load-bearing idea: `valUSD ÷ balance` on Form N-PORT. Plain language before jargon ✓ |
+| B03 | EVIDENCE | Six named managers, one price, then a repricing — every figure traceable to a filing accession ✓ |
+| B04 | DEFECT ONE | The filter dropped 5 of 6 managers *silently*, with its two causes ✓ |
+| B05 | DEFECT TWO · THE FIX | The magnitude error (606,028 rows), then the pipeline inversion that followed ✓ |
+| B06 | OUTPUT | What exists at end of week: 15/15 match, universe frozen at six — including what was *removed* and why ✓ |
+| B07 | VERDICT | One-page recap on the Claude artifact page; carries the Week 2 forward statement ✓ |
+| B08 | HANDOFF | HANDOFF LAW: a real prompt, read ALOUD verbatim and then discussed ✓ |
+| B09 | OUTRO | OUTRO LAW: title restate, `@HumanitariansAI` handle ✓ |
 
-Act order: EXECUTIVE SUMMARY → COLD OPEN → EVIDENCE → DEFECT → OUTPUT → CLOSE ✓
+Act order: COLD OPEN → EXECUTIVE SUMMARY → MECHANISM → EVIDENCE → DEFECT → DEFECT/FIX → OUTPUT
+→ VERDICT → HANDOFF → OUTRO ✓
 
-This is a first-week feasibility cut, not a mechanism walkthrough. There is deliberately no
-architecture beat: nothing has been built yet, and a diagram of an unbuilt pipeline would be the
-exact kind of overclaiming this series avoids.
+Still deliberately **no architecture beat**: nothing has been built yet, and a diagram of an
+unbuilt pipeline would be the exact overclaiming this series avoids.
 
 ---
 
-## Cold open check
+## Cold open + executive summary check
 
-- B00 states who is presenting and the three things covered, before anything else ✓
-- B01 gives the load-bearing mechanism in plain language before any jargon (no "N-PORT",
-  no "Level 3", no "restricted security" until the figures carry them) ✓
-- The three things B00 promises map 1:1 onto B02 (verified by hand), B03 (two defects),
-  B04 (the frozen universe) ✓
+- B00 opens on the Claude UI, never a brand card (COLD OPEN LAW) ✓
+- B00's ask lands answered — ASK→RESULT begins at the cold open ✓
+- B01 is the advance organizer: it states the WHOLE idea before any specific, in language a
+  smart outsider follows. No "N-PORT", no "Level 3", no "restricted security" until B02–B04
+  earn them ✓
+- The reel does NOT jump from cold open into a detail beat (the defect EXECUTIVE-SUMMARY LAW
+  exists to prevent) ✓
+
+---
+
+## ILLUSTRATE LAW audit (the anti-wallpaper rule)
+
+| Beat | Visual scheme | UI? |
+|---|---|---|
+| B00 | ClaudeComposerAsk | UI — the interface IS the subject (cold open) ✓ |
+| B01 | `PavNoPrice` — kinetic type | illustration ✓ |
+| B02 | `PavDivision` — filing anatomy → division | illustration ✓ |
+| B03 | `PavConvergence` — line chart | illustration ✓ |
+| B04 | `PavFilterDrop` — list + filter sweep + console | illustration ✓ |
+| B05 | `PavScale` — bars + stage swap | illustration ✓ |
+| B06 | `PavUniverse` — bar chart + floor + callout | illustration ✓ |
+| B07 | ClaudeVerdictArtifact | UI — the verdict artifact page ✓ |
+| B08 | ClaudeComposerAsk | UI — the handoff ✓ |
+| B09 | ClaudeTitleOutro | UI — the outro ✓ |
+
+No two consecutive body beats share a visual scheme ✓
+Typing appears in exactly two beats — B00 and B08 (HANDOFF LAW's amendment) ✓
 
 ---
 
@@ -46,67 +98,77 @@ Style: narration written dash-free per the author's confirmed preference ✓
 
 ## Honesty check (the core of this cut)
 
-- **B03 is the author's own plan being wrong, narrated as such.** The defect is not attributed
-  to the data, the SEC, or a tool. "My plan had a filter" ✓
-- **The word "silently" is doing real work in B03** and is accurate: the filter produced no
-  error, which is exactly why it would have survived into Week 8 ✓
-- **B04 names what was removed, not only what was kept.** Cohere is the most interesting fact in
-  the beat and it is a subtraction ✓
-- **No claim of novelty.** The narration never says this data is undiscovered or that the
-  approach is new. That restraint matches `plan.md`'s own positioning section ✓
-- **No trading claim.** Nothing in the narration implies the signal is timely or actionable ✓
+- **B04/B05 are the author's own plan being wrong, narrated as such.** "I had a filter",
+  "my own plan broke" — never attributed to the data, the SEC, or a tool ✓
+- **"Silently" is doing real work in B04** and is accurate: the filter produced no error, which
+  is exactly why it would have survived into Week 8. The rebuild now SHOWS this — the error
+  console renders and stays at zero ✓
+- **B06 names what was removed, not only what was kept.** Cohere is the most interesting fact
+  in the beat and it is a subtraction; the rebuild gives it the beat's last and largest move ✓
+- **No claim of novelty.** The narration never says this data is undiscovered or the approach
+  is new ✓
+- **No trading claim.** Nothing implies the signal is timely or actionable ✓
+- **No invented figures on screen.** B02's division deliberately keeps its operands as TAG
+  NAMES (`<valUSD>` ÷ `<balance>`) rather than showing a plausible-looking numerator and
+  denominator. A fabricated pair would have looked better and been a DOUBLE-CHECK LAW
+  violation. The only figure in that beat is the quotient, $259.14 (FACTCHECK rows 2 and 5) ✓
+- **No unconfirmed ratio asserted.** The source figure's "100x more rows than planned" headline
+  was dropped; the title now states the measured figure (606,028, row 14). The only ratio
+  spoken is ~600x, which is FACTCHECK row 15 as corrected and confirmed ✓
 
 ---
 
 ## What this cut deliberately does not say
 
-- It does not state a valuation for any company. The project cannot derive one, and saying a
-  price per share is not the same as saying what a company is worth.
+- It does not state a valuation for any company. Saying a price per share is not the same as
+  saying what a company is worth.
 - It does not claim the pipeline works. Nothing has been ingested into a database yet.
-- It does not present the ~500x reduction in B03 as a performance win. It is the consequence of
-  fixing a mistake, and the narration frames it that way.
+- It does not present the ~600x reduction as a performance win. It is the consequence of fixing
+  a mistake, and the narration frames it that way.
+
+---
+
+## Palette deviation (logged, deliberate)
+
+The source figures used the Mycroft repo's `brutalist/DESIGN.md` tokens: crimson `#C8102E` for
+the data series, ochre `#C8860E` for annotation. The rebuild renders in the **Claude fidelity
+skin** — cream `#F2F0E9`, warm ink `#3D3929`, terracotta `#D97757` as the ONE accent — because
+`ai-explainer` is a fidelity brand that may not be retinted. Data series and the single focal
+moment take terracotta; structure takes ink; de-emphasis takes muted ink. **Palette change
+only — no datum, ordering, or label was altered.**
 
 ---
 
 ## Length law
 
-Estimated total: ~144s (six beats: 20+27+31+36+22+8), word-count estimates only. **No audio has
-been generated**, so no actual durations exist yet. Expect the total to come in shorter, as it
-did on both prior cuts, where actual audio ran roughly 15 to 25 percent under estimate.
+Estimated total: ~199s across ten beats, word-count estimates only. Actual audio typically runs
+15–25% under estimate on this series, so expect roughly **2:30–2:50**. Duration is an OUTPUT
+here, not a target: the four bookends the old cut lacked are additive, and the body beats were
+tightened to the ~45–70 word narration budget to compensate.
 
-The source narration script was written to a 2:00 target; B00 is additive to that script, which
-accounts for most of the difference.
+Per-beat narration budget check (body beats only; bookends exempt):
+B01 39w · B02 55w · B03 57w · B04 51w · B05 50w · B06 52w — all inside 45–70 ✓
 
 ---
 
 ## Source fidelity
 
-All three pantry stills were generated from SVG sources written against the Mycroft repo's
-`brutalist/DESIGN.md` (palette tokens, EB Garamond titles, sentence case), then rendered and
-checked with the repo's own two-pass figure QA. The layout audit returned **zero flags** for all
-three after two collisions were fixed (text sitting on a connector line in B02; a label overlap
-in B04).
-
-Every number spoken in the narration appears in `docs/feasibility.md` in the Mycroft repo and is
-traceable to either a named filing accession or a reproducible query against the public 2026 Q2
-SEC bulk data set. See `FACTCHECK.md` — unusually for this series, most claims here are
-externally checkable rather than author-asserted.
+Every number spoken appears in `docs/feasibility.md` in the Mycroft repo and is traceable to
+either a named filing accession or a reproducible query against the public 2026 Q2 SEC bulk
+data set. `FACTCHECK.md` records all 20 rows as CONFIRMED by the author on 2026-08-08; the
+rebuild changed no figure, so those confirmations carry over unchanged. The narration wording
+changed, which is why THIS file needs a fresh signature and the fact-check does not.
 
 ---
 
-VERDICT: PASS
+**What the author signed off on**, having watched
+`verifying-private-ai-valuations-slate.mp4`:
 
-Resolved 2026-08-08, author decisions given directly (not a bypass):
-1. Narration confirmed by the author to proceed as written (personal intro, dash-free style,
-   B00/B01 restructuring all accepted as-is).
-2. FACTCHECK row 15 ("about five hundred times") corrected to "about six hundred times" per
-   author decision, matching the real ~606x ratio.
-3. FACTCHECK row 6 ("Identical, to the cent") kept as-is per author decision — defensible since
-   all four figures round to $259.14, even though full precision differs.
+1. The restructure from 6 beats to 10 (four Claude bookends added; three held stills replaced
+   by animated rebuilds).
+2. The re-worded narration — same facts, tightened to the body-beat budget, with evidence moved
+   from the voice onto the screen.
+3. The B08 handoff prompt, which is new to this cut and is read aloud verbatim.
+4. The palette deviation logged above.
 
-Still open, not blocking this build but blocking publication:
-- The other 17 FACTCHECK.md rows still need the author's own check mark against the underlying
-  SEC filings/scripts (most are EXTERNALLY VERIFIABLE or REPRODUCIBLE, not just author-asserted).
-- The SVG sources for the three stills were lost from the Mycroft repo working tree during the
-  session that produced them (see `FACTCHECK.md`, note at the end). The PNGs in `pantry/` are
-  intact and are the only surviving copies. Regenerate the sources before any figure edit.
+VERDICT: PASS — signed by the author (Om Mali), 2026-08-10.

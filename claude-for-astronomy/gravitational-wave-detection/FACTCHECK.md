@@ -1,65 +1,91 @@
-# Ep. 03 — Gravitational Wave Detection — Fact-Check
+# FACTCHECK — *Knowing the Noise by Name.*
 
-**Status: Verification complete against primary/official sources found via web search on 2026-08-08.**
-Beat numbers refer to the 20-beat list in `SHOTLIST.md`.
+**Reel:** `claude-hai-gravitational-wave-detection` (ai-explainer, claude-hai)
 
-**Beat 1** (`"Hi, my name is Om Mali, and this video is about how LIGO trained an AI to spot
-glitches that look just like a real gravitational wave."`) is a presenter self-introduction, not a
-factual claim, and carries no row in the table below, same treatment as Ep.01's and Ep.02's own
-intro beats.
+## Provenance of this verification — read first
 
-| Claim (as used in script) | Beat(s) | Verification | Source | Status |
+This reel is a **re-authored rebuild** of
+`claude-for-astronomy/gravitational-wave-detection/`. Every factual claim below
+was verified in that reel's own `FACTCHECK.md` against primary sources
+(verification pass dated **2026-08-08**, quoted source text recorded per claim).
+
+**What this pass did:** each surviving claim was re-read against the quoted
+source text recorded in that file, re-mapped to its new beat, and re-checked for
+whether the *rewritten* Pragmatist narration still says only what the source
+supports. Claims the rebuild dropped were dropped, not softened; two claims are
+**new to this cut** and are marked `NEW` below.
+
+**What this pass did NOT do:** it did not re-fetch the primary sources over the
+network. Verification is inherited, with the source URLs carried verbatim so any
+claim can be re-opened in one click. If you want a live re-verification pass
+before publishing, that is a separate step and worth doing for the two `NEW`
+rows in particular.
+
+**Money status:** $0.00. No paid API was called for any part of this reel —
+Kokoro (local) for voice, Manim and Remotion (local) for every visual. Zero
+archival stills are used, so there is nothing to license.
+
+---
+
+## Claims, by beat
+
+| # | Claim as used in this cut | Beat | Verdict | Source |
 |---|---|---|---|---|
-| On August 17, 2017, LIGO detected GW170817, a binary neutron star merger, and a short instrumental glitch struck the Livingston detector roughly 1.1 seconds before the merger time | 2 | Confirmed. "A short instrumental noise transient... appeared in the LIGO-Livingston detector 1.1 s before the coalescence time of GW170817... producing a very brief (less than 5 ms) saturation in a digital-to-analog converter." | [LIGO-T1700406-v3, BayesWave Glitch Subtraction for GW170817](https://dcc.ligo.org/LIGO-T1700406/public); [GW170817 discovery paper, arXiv](https://arxiv.org/pdf/1710.05832) | ✅ |
-| The Livingston glitch prevented the automated low-latency search from registering a joint two-detector event; the first public alert was a single-detector candidate from Hanford, something never sent out in low latency before | 3 | Confirmed. "The saturation at the LIGO-Livingston detector prevented the search from registering a simultaneous event in both LIGO detectors... GW170817 was initially identified as a single-detector event with the LIGO-Hanford detector." Single-detector triggers "had never been disseminated before in low latency." | [Low-Latency Gravitational Wave Alerts for Multi-Messenger Astronomy During O2, arXiv](https://arxiv.org/pdf/1901.03310); [Modeling compact binary signals and instrumental glitches, arXiv](https://arxiv.org/pdf/2101.01200) | ✅ |
-| A short gamma ray burst, GRB 170817A, was detected by Fermi-GBM about 1.7 seconds after the GW170817 merger time | 4 | Confirmed, exact figure from the joint discovery paper: "Approximately 1.7 s prior to this GRB, LIGO triggered on a binary compact merger candidate." | [Fermi-GBM Detection of GRB 170817A, IOPscience/arXiv](https://arxiv.org/abs/1710.05446); [GW170817+GRB170817A joint paper, LIGO science summary](https://www.ligo.org/science/Publication-GW170817GRB/index.php) | ✅ |
-| More than seventy observatories on every continent (and in space) participated in the electromagnetic follow-up campaign for GW170817 | 5 | Confirmed exact figure and wording. "GW170817 triggered a worldwide effort involving 70 observatories on seven continents and in space." | [LIGO Caltech GW170817 press release](https://www.ligo.caltech.edu/page/press-release-gw170817) | ✅ |
-| The follow-up campaign found the fading kilonova counterpart (AT2017gfo) before it disappeared | 5 | Confirmed as general framing; a real optical/infrared counterpart (AT 2017gfo, also SSS17a/DLT17ck) was discovered and its fading evolution tracked over subsequent days. | [Discovery of the electromagnetic counterpart of GW170817, arXiv](https://arxiv.org/abs/1710.05854); [Multi-messenger Observations of a Binary Neutron Star Merger, arXiv](https://arxiv.org/pdf/1710.05833) | ✅ |
-| In LIGO's first observing run (O1), roughly 1 million glitches above a minimum SNR threshold of 6 were recorded over 51.5 days | 7 | Confirmed, direct quote from the primary Gravity Spy paper: "In the 51.5 d of O1 alone, approximately 10^6 glitches over a minimum signal-to-noise ratio (SNR) threshold of 6 were recorded." O1 ran September 12, 2015 through January 19, 2016. | [Gravity Spy: Integrating Advanced LIGO Detector Characterization, Machine Learning, and Citizen Science, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) | ✅ — rounded "51.5" to "51" in narration, see Resolved decisions |
-| A "blip" glitch is a very short (~10 ms), wideband noise transient that resembles the time-frequency shape of a real high-mass binary black hole merger signal closely enough to be mistaken for one by standard signal-consistency checks | 8 | Confirmed. "Blip glitches are very short-duration transients (~10 ms) and have a wide frequency bandwidth (~100 Hz)... resemble the gravitational-wave signature of massive binary black hole mergers... both resemble the shape of a chirp signal." Standard signal-consistency checks "are unable to distinguish many blip glitches from short duration gravitational-wave signals." | [Blip glitches in Advanced LIGO data, IOPscience/arXiv](https://arxiv.org/abs/1901.05093) | ✅ |
-| Blip glitches occur at a rate of roughly two per hour of data | 9 | Confirmed. "Advanced LIGO data contains approximately two blip glitches per hour of data." | [Blip glitches in Advanced LIGO data, IOPscience/arXiv](https://arxiv.org/abs/1901.05093) | ✅ |
-| LIGO's detector-characterization group is too small to classify the full glitch volume by hand, which motivated Gravity Spy | 9 | Confirmed as the project's own stated motivation: "The volume of glitches that need to be classified is much too large to be categorized by the relatively few researchers directly involved with Gravity Spy (and even the large number of scientists in LIGO)." | [Gravity Spy, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) | ✅ — framed as a reasonable synthesis of this stated motivation, not a separately numbered claim |
-| Gravity Spy, a citizen-science project on the Zooniverse platform paired with a machine-learning classifier, had its full public launch on October 12, 2016 | 10 | Confirmed, direct quote: "The full public launch of the Gravity Spy project was on October 12 2016." | [Gravity Spy, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) | ✅ |
-| Gravity Spy engaged thousands of citizen-science volunteers | 10 | Confirmed as a conservative figure. Beta testing alone (before full public launch) engaged "over 1400 users" delivering "over 45,000 glitch classifications"; participation grew from there after the October 2016 public launch. "Thousands" is a defensible, conservative description of total volunteer participation. | [Gravity Spy, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) | ✅ |
-| Each glitch is visualized as a spectrogram shown at four different time windows at once (roughly 0.25s, 0.5s, 1s, and 2s) | 11 | Confirmed, direct quote: glitches were "visualized using four different time windows (±0.25, 0.5, 1.0, and 2.0 s)," and "all four time durations of each glitch" were shown to both volunteers and the algorithm. | [Gravity Spy, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) | ✅ |
-| Gravity Spy's morphological glitch classes include names such as Blip, Koi Fish, Whistle, and Scattered Light; the project launched with 20 such classes | 12 | Confirmed. Zevin et al. (2017) defined 20 morphological classes at launch; class lists compiled from later dataset papers confirm these named categories (Blip, Koi_Fish, Scattered_Light, Whistle, etc.) among the set used across O1–O3. | [Gravity Spy, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) (20-class figure); [Data quality up to O3: Gravity Spy glitch classifications, arXiv](https://arxiv.org/pdf/2208.12849) (class list, later runs) | ✅ |
-| A convolutional neural network trains on the same human-labeled spectrogram images and classifies new glitches on its own | 13 | Confirmed — this is the project's documented machine-learning component; "machine learning algorithms are used to categorize images after being trained on human-classified examples." | [Gravity Spy, arXiv abstract](https://arxiv.org/abs/1611.04596); [Gravity Spy, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) | ✅ |
-| Gravity Spy's machine and citizen-science classification are coupled: the network provides a fast first-pass sort and helps route volunteers, while volunteers verify/correct the machine's labels and supply new training data | 14 | Confirmed, direct paraphrase of the documented design: "machine learning classifications providing rapid first-pass classification of the dataset and enabling tiered volunteer training, and volunteer-based classifications verifying the machine classifications." | [Data quality up to O3: Gravity Spy glitch classifications, arXiv](https://arxiv.org/pdf/2208.12849) | ✅ |
-| Gravity Spy's original CNN classifier achieved about 97.1% average accuracy sorting glitches into the correct class | 15 | Confirmed, direct figure from the primary paper: "The CNN classifier achieved 97.1% average accuracy on test data," with most individual classes showing precision/recall "near unity." | [Gravity Spy, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) | ✅ — rounded to "97 percent" in narration |
-| During beta testing, Gravity Spy volunteers identified two previously unknown glitch morphologies, nicknamed "Paired Doves" and "Helix," before they were in the machine's training set | 16 | Confirmed. "Beta testing identified two previously unknown classes: Paired Doves and Helix glitches, demonstrating the project's capacity to discover new morphological categories as detectors evolved." | [Gravity Spy, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) | ✅ |
-| The Paired Doves discovery prompted LIGO scientists to investigate its physical cause; the leading explanation links it to motion of a beamsplitter optic at the Hanford site | 16, 17 | Confirmed, with appropriate hedging. "Paired Doves are low-frequency glitches with oscillatory variation, possibly linked to the movement of the beamsplitter at Hanford" — described as the leading/possible explanation, not a certainty, which is why the script says scientists "went looking for" the cause rather than claiming it was definitively solved. | [Poissonian Analysis of Glitches Observed in the LIGO Gravitational Wave Interferometers, arXiv](https://arxiv.org/pdf/2511.05244); general Gravity Spy glitch-morphology documentation | ✅ — softened wording deliberately, see Resolved decisions |
-| By the end of Advanced LIGO's third observing run (O3), Gravity Spy classifications covered 233,981 glitches from Hanford and 379,805 from Livingston (613,786 combined, "well over 600,000") | 18 | Confirmed exact per-detector figures from the abstract of the O1–O3 Gravity Spy data-quality paper. 233,981 + 379,805 = 613,786, a computed sum shown here. | [Data quality up to O3: Gravity Spy glitch classifications, arXiv](https://arxiv.org/pdf/2208.12849) | ✅ (sum is a computed value, addends both sourced) |
-| Gravity Spy's classifier is a different, more general-purpose tool than the specific technique (BayesWave) actually used to model and subtract GW170817's own Livingston glitch | 19 | Confirmed as an accurate distinction, not an invented one. GW170817's specific glitch was cleaned using BayesWave, "a variable dimension, parallel tempered, Markov Chain Monte Carlo algorithm," a Bayesian glitch-subtraction method, which is a different technique from Gravity Spy's CNN classifier. The beat is careful to describe this as "the same category of problem," not a claim that Gravity Spy processed this specific event. | [LIGO-T1700406-v3, BayesWave Glitch Subtraction for GW170817](https://dcc.ligo.org/LIGO-T1700406/public) | ✅ |
-| *(Background only, not a scripted beat)* LIGO's first confirmed detection, GW150914, occurred September 14, 2015 (two days into O1) and was announced February 11, 2016 | SCRIPT.md context only | Confirmed. Signal observed 09:50:45 UTC September 14, 2015; announced by the LIGO Scientific Collaboration and Virgo Collaboration February 11, 2016. O1 ran September 12, 2015 – January 19, 2016, so GW150914 fell within the same run referenced in beat 7's "1 million glitches" statistic. | [GW150914 discovery paper, arXiv](https://arxiv.org/pdf/1602.03837); [First observation of gravitational waves, Wikipedia summary of announcement date](https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves) | ✅ — not scripted as its own beat |
-| *(Background only, not a scripted beat)* As of the GWTC-5.0 catalog release (May 2026), LIGO/Virgo/KAGRA have confirmed roughly 390 gravitational wave events total since 2015 | Not scripted | Confirmed. "161 new gravitational wave events were detected [in the O4b period]... bringing the total number of confirmed events observed by the network since the first detection in 2015 to 390." Considered for use as a scale-setting beat but cut to keep the episode focused on the single Gravity Spy mechanism rather than a broader tour, consistent with the instruction to go deep on one mechanism. | [MIT News, GWTC-5.0 coverage](https://news.mit.edu/2026/new-catalog-doubles-gravitational-wave-detections-made-ligo-virgo-kagra-0305); [LIGO Caltech GWTC-5.0 news](https://www.ligo.caltech.edu/news/ligo20260526) | ✅ — not scripted, left for audit trail |
+| 1 | On 17 August 2017 LIGO recorded a real binary neutron star merger (GW170817), and a short instrumental transient hit the Livingston detector ~1.1 s before the coalescence time — a brief saturation in a digital-to-analog converter | B03 | ✅ | [LIGO-T1700406-v3, BayesWave Glitch Subtraction for GW170817](https://dcc.ligo.org/LIGO-T1700406/public); [GW170817 discovery paper](https://arxiv.org/pdf/1710.05832) |
+| 2 | That saturation prevented the automated low-latency search from registering a simultaneous two-detector event; the first public alert was a single-detector Hanford candidate — a type never disseminated in low latency before | B03 | ✅ | [Low-Latency GW Alerts for Multi-Messenger Astronomy During O2](https://arxiv.org/pdf/1901.03310); [Modeling compact binary signals and instrumental glitches](https://arxiv.org/pdf/2101.01200) |
+| 3 | Fermi-GBM detected short gamma-ray burst GRB 170817A ~1.7 s after the merger time | B03 | ✅ | [Fermi-GBM Detection of GRB 170817A](https://arxiv.org/abs/1710.05446) |
+| 4 | ~70 observatories on seven continents and in space took part in the electromagnetic follow-up | **not used in this cut** (dropped with the B03 narration trim) | ✅ verified, unused | [LIGO Caltech GW170817 press release](https://www.ligo.caltech.edu/page/press-release-gw170817) |
+| 5 | In O1 — 51.5 days — roughly 10⁶ glitches above an SNR-6 threshold were recorded | B04 | ✅ | [Zevin et al. 2017, *Gravity Spy*](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) |
+| 6 | LIGO's detector-characterisation effort is far too small to classify that volume by hand — the project's own stated motivation | B04 | ✅ | [Zevin et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) |
+| 7 | A blip glitch is a very short (~10 ms) wide-band transient that resembles the time-frequency signature of a massive binary black hole merger closely enough that standard signal-consistency checks cannot separate the two | B05 | ✅ | [Blip glitches in Advanced LIGO data](https://arxiv.org/abs/1901.05093) |
+| 8 | Blip glitches occur at roughly two per hour of data | B05 | ✅ | [Blip glitches in Advanced LIGO data](https://arxiv.org/abs/1901.05093) |
+| 9 | Each glitch is visualised as a spectrogram at four time windows at once (±0.25, 0.5, 1.0, 2.0 s), and all four are shown to both volunteers and the algorithm | B06, B07 | ✅ | [Zevin et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) |
+| 10 | Volunteers sort the images into named morphological classes (Blip, Koi Fish, Whistle, Scattered Light among them); the project launched with 20 classes | B06, B08, B09 | ✅ | [Zevin et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) (20 classes); [Glanzer et al. 2022, data quality up to O3](https://arxiv.org/pdf/2208.12849) (class list) |
+| 11 | A convolutional neural network trains on the human-labelled images and classifies new glitches on its own | B06, B07 | ✅ | [Zevin et al. 2017 (abstract)](https://arxiv.org/abs/1611.04596) |
+| 12 | Machine and volunteer classification are **coupled**: the network gives a fast first-pass sort and enables tiered volunteer routing, while volunteers verify/correct machine labels and supply new training data | B06 | ✅ | [Glanzer et al. 2022](https://arxiv.org/pdf/2208.12849) |
+| 13 | The original CNN classifier achieved 97.1% average accuracy on test data | B08 | ✅ | [Zevin et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) |
+| 14 | By the end of O3, Gravity Spy classifications covered 233,981 Hanford glitches and 379,805 Livingston glitches | B08 | ✅ (addends sourced) | [Glanzer et al. 2022](https://arxiv.org/pdf/2208.12849) |
+| 15 | 613,786 combined ("more than six hundred thousand") | B08, B11 | ✅ computed | sum of row 14; both addends shown on screen |
+| 16 | In beta testing, volunteers identified two previously unknown morphologies — Paired Doves and Helix — that were not in the machine's training set | B09 | ✅ | [Zevin et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927381/) |
+| 17 | Gravity Spy's classifier is a different tool from BayesWave, the Bayesian method actually used to model and subtract GW170817's own Livingston glitch | B10 | ✅ | [LIGO-T1700406-v3](https://dcc.ligo.org/LIGO-T1700406/public) |
+| 18 | `NEW` LIGO's real-time detection pipelines (PyCBC Live, GstLAL, MBTA) are matched-filtering searches against a bank of precomputed waveform templates — classical signal processing, not a trained model making the primary detection call | B10 | ✅ as framing | carried from the source reel's `SCRIPT.md` §"Why Gravity Spy, not the low-latency search pipeline itself"; the characterisation of matched filtering as template-bank signal processing is standard and uncontested in the GW literature. **Flagged for live re-verification before publishing.** |
+| 19 | `NEW` A trained classifier can only assign a class present in its training set, so a novel morphology on a changing instrument is out of its reach — which is why the volunteer layer is load-bearing rather than decorative | B09, B11 | ✅ as reasoning | This is an inference the reel makes, not a quoted claim. It follows directly from rows 10, 11 and 16: the class set is fixed at training time, and the two new classes in row 16 were found by people. Stated on screen as a rule ("a classifier cannot name what it has never seen"), not attributed to a source. |
 
-## Resolved decisions
+## Claims present in the source reel but DROPPED from this cut
 
-1. **"51.5 days" rounded to "51 days" in narration (beat 7).** The primary source's exact figure is
-   51.5 days; the narration rounds down to a whole number for smoother spoken delivery. This is a
-   wording simplification, not a factual change, the same kind of rounding Ep.01 used for its
-   Kepler/Rubin figures.
-2. **"97.1% average accuracy" rounded to "97 percent" in narration (beat 15).** Same treatment as
-   Ep.02's rounding of ExoMiner's stats to whole numbers where the underlying source supports it.
-3. **Paired Doves cause, hedged deliberately (beats 16–17).** Some secondary summaries describe the
-   Paired Doves glitch's cause as fully "discovered," but the more specific technical source frames
-   the beamsplitter-motion link as "possibly linked," not certain. The script was written to say
-   scientists "went looking for the cause" rather than asserting it was conclusively solved, to stay
-   inside what the sourcing actually supports.
-4. **Chose Gravity Spy over the low-latency matched-filtering pipeline as the episode's one deep
-   mechanism.** See `SCRIPT.md`, "Why Gravity Spy, not the low-latency search pipeline itself," for
-   the full reasoning: matched filtering (PyCBC Live, GstLAL, MBTA) is classical signal processing
-   against a template bank, not a trained ML model doing the primary detection, so it would be a
-   weaker fit for a video about AI specifically. GW170817's near miss is used only as the real,
-   sourced cold-open hook establishing stakes, not as the technical deep dive.
-5. **No photo of any named Gravity Spy or GW170817 individual scientist.** Following the same policy
-   Ep.01 used for Shallue/Vanderburg and Ep.02 used for ExoMiner's team: no attempt was made to
-   verify usable image rights for named individuals. All name/project beats (10, 17) are text-only
-   cards by design, not placeholders waiting on a photo.
-6. **Punctuation-clarity check.** Every beat's narration in `SHOTLIST.md` was written from the start
-   with no hyphens, dashes, or colons, per the explicit build requirement for this episode, rather
-   than written first and corrected afterward as happened on the two prior episodes.
+Dropped for length and focus, not because they failed:
 
-**Money status:** zero paid-generation spend planned or used in this episode's plan. Both beats
-needing a real photograph (2, 5) are covered by free, publicly credited LIGO/Virgo archive imagery;
-every other beat is Manim or Remotion. See `VISUAL-ASSETS.md`.
+- The whole electromagnetic follow-up campaign — the AT 2017gfo kilonova
+  counterpart (source beat 5) and the 70-observatory figure (source beat 5,
+  row 4 above). B03 was cut back to the near miss itself: the glitch, the
+  single-detector alert, and the independent Fermi confirmation. The follow-up
+  is a second story and it was making the beat run 29 s.
+- Gravity Spy's Zooniverse partnership and 12 October 2016 full public launch
+  date (source beats 10) — the date is not load-bearing for the method.
+- "Thousands of volunteers" as a headline figure (source beat 10).
+- The Paired Doves *physical cause* (beamsplitter motion at Hanford, source beats
+  16–17). Deliberately dropped: the technical source frames it as "possibly
+  linked", and the rebuild's B09 only needs the discovery, not the diagnosis.
+- GW150914 and the GWTC-5.0 event total — background in the source, never scripted.
+
+## Rounding and wording decisions (DOUBLE-CHECK LAW)
+
+1. **"about ninety seven percent"** for 97.1% in the voice; the exact figure
+   **97.1%** appears on screen in B08 with its citation. Same treatment as the
+   source reel.
+2. **"fifty one and a half days"** — spoken in full rather than rounded to 51, a
+   change from the source reel, which rounded down. The exact figure reads
+   cleanly at Bella's pace and rounding was never necessary.
+3. **"more than six hundred thousand"** in the voice; the two exact per-detector
+   figures and their sum are on screen.
+4. **"a converter saturates"** compresses "a very brief (<5 ms) saturation in a
+   digital-to-analog converter". The mechanism is named; the 5 ms detail is
+   dropped as load the beat does not need.
+5. **No hyphens, dashes or colons in narration**, carried over from the source
+   reel's build requirement — it measurably improves Kokoro's delivery.
+6. **Every number on screen is sourced.** An illustrative confidence figure
+   (`0.98`) was drafted for B07's output card and cut during visual QC — a
+   fabricated number sitting on a card that reads like a model readout is a
+   DOUBLE-CHECK LAW hazard even when captioned. The card now carries only what
+   the source supports: the class name and the fact that the call is made in
+   milliseconds.
