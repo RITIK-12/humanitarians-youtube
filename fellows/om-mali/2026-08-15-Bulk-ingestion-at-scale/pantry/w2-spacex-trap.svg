@@ -1,0 +1,48 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d" font-family="'Inter', sans-serif">
+  <title id="t">One filing, one company, two prices exactly 10x apart</title>
+  <desc id="d">Six SpaceX rows from a single Baron Focused Growth Fund filing. Two rows tagged common price at 112.00 and four tagged preferred price at 1,120.00 - exactly ten times higher. Three different spellings of the issuer appear, including the filer's own typo.</desc>
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="20" font-family="'EB Garamond', Georgia, serif" fill="#2a1a0e">One filing, one company, two prices exactly 10x apart</text>
+  <text x="40" y="64" font-size="13" fill="#545454">Baron Focused Growth Fund - accession 0001752724-24-195357 - 2024-06-30</text>
+  <rect x="40" y="92" width="620" height="228" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="56" y="116" font-size="11" font-weight="700" fill="#545454">CAT</text>
+  <text x="104" y="116" font-size="11" font-weight="700" fill="#545454">ISSUER NAME AS FILED</text>
+  <text x="452" y="116" font-size="11" font-weight="700" text-anchor="end" fill="#545454">SHARES</text>
+  <text x="566" y="116" font-size="11" font-weight="700" text-anchor="end" fill="#545454">VALUE USD</text>
+  <text x="648" y="116" font-size="11" font-weight="700" text-anchor="end" fill="#545454">PRICE</text>
+  <line x1="56" y1="124" x2="648" y2="124" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="56" y="146" font-size="11" font-family="'JetBrains Mono', monospace" fill="#545454">EC</text>
+  <text x="104" y="146" font-size="11" font-family="'JetBrains Mono', monospace" fill="#2a1a0e">Space Exploration Technologies</text>
+  <text x="452" y="146" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">629,570</text>
+  <text x="566" y="146" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">70,511,840</text>
+  <text x="648" y="146" font-size="12" font-family="'JetBrains Mono', monospace" text-anchor="end" font-weight="700" fill="#2a1a0e">$112.00</text>
+  <text x="56" y="175" font-size="11" font-family="'JetBrains Mono', monospace" fill="#545454">EC</text>
+  <text x="104" y="175" font-size="11" font-family="'JetBrains Mono', monospace" fill="#2a1a0e">Space Exploration Technologies</text>
+  <text x="452" y="175" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">143,170</text>
+  <text x="566" y="175" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">16,035,040</text>
+  <text x="648" y="175" font-size="12" font-family="'JetBrains Mono', monospace" text-anchor="end" font-weight="700" fill="#2a1a0e">$112.00</text>
+  <text x="56" y="204" font-size="11" font-family="'JetBrains Mono', monospace" fill="#545454">EP</text>
+  <text x="104" y="204" font-size="11" font-family="'JetBrains Mono', monospace" fill="#2a1a0e">SPACE EXPLORATION TECH CORP</text>
+  <text x="452" y="204" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">9,259</text>
+  <text x="566" y="204" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">10,370,080</text>
+  <text x="648" y="204" font-size="12" font-family="'JetBrains Mono', monospace" text-anchor="end" font-weight="700" fill="#C8102E">$1,120.00</text>
+  <text x="56" y="233" font-size="11" font-family="'JetBrains Mono', monospace" fill="#545454">EP</text>
+  <text x="104" y="233" font-size="11" font-family="'JetBrains Mono', monospace" fill="#2a1a0e">SPACE EXPLORATION TECHNOLOGICS</text>
+  <text x="452" y="233" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">12,346</text>
+  <text x="566" y="233" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">13,827,520</text>
+  <text x="648" y="233" font-size="12" font-family="'JetBrains Mono', monospace" text-anchor="end" font-weight="700" fill="#C8102E">$1,120.00</text>
+  <text x="56" y="262" font-size="11" font-family="'JetBrains Mono', monospace" fill="#545454">EP</text>
+  <text x="104" y="262" font-size="11" font-family="'JetBrains Mono', monospace" fill="#2a1a0e">Space Exploration Technologies</text>
+  <text x="452" y="262" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">29,630</text>
+  <text x="566" y="262" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">33,185,600</text>
+  <text x="648" y="262" font-size="12" font-family="'JetBrains Mono', monospace" text-anchor="end" font-weight="700" fill="#C8102E">$1,120.00</text>
+  <text x="56" y="291" font-size="11" font-family="'JetBrains Mono', monospace" fill="#545454">EP</text>
+  <text x="104" y="291" font-size="11" font-family="'JetBrains Mono', monospace" fill="#2a1a0e">Space Exploration Technologies</text>
+  <text x="452" y="291" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">1,479</text>
+  <text x="566" y="291" font-size="11" font-family="'JetBrains Mono', monospace" text-anchor="end" fill="#545454">1,656,480</text>
+  <text x="648" y="291" font-size="12" font-family="'JetBrains Mono', monospace" text-anchor="end" font-weight="700" fill="#C8102E">$1,120.00</text>
+  <line x1="40" y1="336" x2="660" y2="336" stroke="#C8860E" stroke-width="2"/>
+  <text x="40" y="358" font-size="13" fill="#2a1a0e">Not a disagreement between managers - it is inside one filing. 309 of 624 SpaceX</text>
+  <text x="40" y="376" font-size="13" fill="#2a1a0e">fund-periods show this, and no other company shows it at all.</text>
+  <text x="40" y="412" font-size="11" fill="#545454" font-family="'JetBrains Mono', monospace">SOURCE: SEC N-PORT, accession 0001752724-24-195357 - held for human adjudication, never auto-adjusted</text>
+</svg>

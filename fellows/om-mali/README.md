@@ -36,8 +36,12 @@ decides whether anything is published.
 
 ## Projects in this folder
 
+*(The Private AI Valuation Agent runs as a weekly series from 2026-08-08 onward — same channel,
+same persistent voice, same ai-explainer spine each week.)*
+
 - [2026 07 27 Building Buzz Tracker Dashboard](./2026-07-27-Building-Buzz-Tracker_Dashboard/)
 - [2026 08 01 Creating Signal Endpoint](./2026-08-01-Creating-Signal-Endpoint/)
-- [2026 08 08 Verifying Private AI Valuations](./2026-08-08-Verifying-Private-AI-Valuations/) — *built with brutalist.art (`ai-explainer` / `claude-hai`), 10 beats, 2:35, 3840×2160. GATE P signed, all 20 FACTCHECK rows confirmed, GATE V clean. The earlier 6-beat static cut is archived at `_previous-build/`.*
+- [2026 08 08 Verifying Private AI Valuations](./2026-08-08-Verifying-Private-AI-Valuations/) — *week 1. Built with brutalist.art (`ai-explainer` / `claude-hai`), 10 beats, 2:35, 3840×2160. GATE P signed, all 20 FACTCHECK rows confirmed, GATE V clean. The earlier 6-beat static cut is archived at `_previous-build/`.*
+- [2026 08 15 Bulk Ingestion at Scale](./2026-08-15-Bulk-ingestion-at-scale/) — *week 2. 11 beats, 3:00, 3840×2160. GATE P signed, GATE L + GATE V clean, 20 FACTCHECK rows traced (row 16 is derived, not quoted). The three week-2 figures and their SVG sources now live in this folder's `pantry/`, moved out of the Mycroft working tree.*
 
 <!-- END BRUTALIST REBUILD GUIDE -->

@@ -1,0 +1,63 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d" font-family="'Inter', sans-serif">
+  <title id="t">Anthropic, priced by the funds that own it</title>
+  <desc id="d">A step chart of Anthropic's per-share mark across 33 period ends from April 2023 to April 2026, rising from 11.79 to 388.19. The line is flat for long stretches and jumps at funding rounds. A dashed line marks the limit of the bulk data; the 589.01 mark verified by hand sits beyond it.</desc>
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="20" font-family="'EB Garamond', Georgia, serif" fill="#2a1a0e">Anthropic, priced by the funds that own it</text>
+  <text x="40" y="64" font-size="13" fill="#545454">33 period ends rebuilt from filings - marks move in steps, not drifts</text>
+  <line x1="68" y1="340.0" x2="620" y2="340.0" stroke="#D4D4D4" stroke-width="1" opacity="0.6"/>
+  <text x="58" y="344.0" font-size="11" text-anchor="end" fill="#545454" font-family="'JetBrains Mono', monospace">$0</text>
+  <line x1="68" y1="267.5" x2="620" y2="267.5" stroke="#D4D4D4" stroke-width="1" opacity="0.6"/>
+  <text x="58" y="271.5" font-size="11" text-anchor="end" fill="#545454" font-family="'JetBrains Mono', monospace">$200</text>
+  <line x1="68" y1="195.0" x2="620" y2="195.0" stroke="#D4D4D4" stroke-width="1" opacity="0.6"/>
+  <text x="58" y="199.0" font-size="11" text-anchor="end" fill="#545454" font-family="'JetBrains Mono', monospace">$400</text>
+  <line x1="68" y1="122.5" x2="620" y2="122.5" stroke="#D4D4D4" stroke-width="1" opacity="0.6"/>
+  <text x="58" y="126.5" font-size="11" text-anchor="end" fill="#545454" font-family="'JetBrains Mono', monospace">$600</text>
+  <path d="M80.6,335.7 L124.3,335.7 L124.3,335.0 L167.1,335.0 L167.1,335.6 L210.0,335.6 L210.0,322.3 L237.9,322.3 L237.9,329.1 L251.8,329.1 L251.8,329.1 L266.3,329.1 L266.3,329.1 L280.2,329.1 L280.2,329.1 L294.7,329.1 L294.7,329.1 L309.1,329.1 L309.1,329.1 L323.1,329.1 L323.1,328.3 L337.5,328.3 L337.5,327.2 L351.4,327.2 L351.4,326.4 L365.9,326.4 L365.9,326.4 L380.3,326.4 L380.3,318.8 L393.3,318.8 L393.3,319.2 L407.8,319.2 L407.8,319.7 L421.7,319.7 L421.7,320.9 L436.2,320.9 L436.2,316.5 L450.1,316.5 L450.1,315.5 L464.5,315.5 L464.5,286.5 L479.0,286.5 L479.0,288.9 L492.9,288.9 L492.9,288.9 L507.4,288.9 L507.4,288.9 L520.4,288.9 L520.4,266.3 L521.3,266.3 L521.3,288.9 L535.8,288.9 L535.8,288.9 L549.7,288.9 L549.7,283.9 L550.2,283.9 L550.2,246.1 L562.8,246.1 L562.8,246.1 L563.2,246.1 L563.2,246.1 L577.6,246.1 L577.6,246.1 L591.6,246.1 L591.6,219.1" fill="none" stroke="#C8102E" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="80.6" cy="335.7" r="2.6" fill="#C8102E"/>
+  <circle cx="124.3" cy="335.0" r="2.6" fill="#C8102E"/>
+  <circle cx="167.1" cy="335.6" r="2.6" fill="#C8102E"/>
+  <circle cx="210.0" cy="322.3" r="2.6" fill="#C8102E"/>
+  <circle cx="237.9" cy="329.1" r="2.6" fill="#C8102E"/>
+  <circle cx="251.8" cy="329.1" r="2.6" fill="#C8102E"/>
+  <circle cx="266.3" cy="329.1" r="2.6" fill="#C8102E"/>
+  <circle cx="280.2" cy="329.1" r="2.6" fill="#C8102E"/>
+  <circle cx="294.7" cy="329.1" r="2.6" fill="#C8102E"/>
+  <circle cx="309.1" cy="329.1" r="2.6" fill="#C8102E"/>
+  <circle cx="323.1" cy="328.3" r="2.6" fill="#C8102E"/>
+  <circle cx="337.5" cy="327.2" r="2.6" fill="#C8102E"/>
+  <circle cx="351.4" cy="326.4" r="2.6" fill="#C8102E"/>
+  <circle cx="365.9" cy="326.4" r="2.6" fill="#C8102E"/>
+  <circle cx="380.3" cy="318.8" r="2.6" fill="#C8102E"/>
+  <circle cx="393.3" cy="319.2" r="2.6" fill="#C8102E"/>
+  <circle cx="407.8" cy="319.7" r="2.6" fill="#C8102E"/>
+  <circle cx="421.7" cy="320.9" r="2.6" fill="#C8102E"/>
+  <circle cx="436.2" cy="316.5" r="2.6" fill="#C8102E"/>
+  <circle cx="450.1" cy="315.5" r="2.6" fill="#C8102E"/>
+  <circle cx="464.5" cy="286.5" r="2.6" fill="#C8102E"/>
+  <circle cx="479.0" cy="288.9" r="2.6" fill="#C8102E"/>
+  <circle cx="492.9" cy="288.9" r="2.6" fill="#C8102E"/>
+  <circle cx="507.4" cy="288.9" r="2.6" fill="#C8102E"/>
+  <circle cx="520.4" cy="266.3" r="2.6" fill="#C8102E"/>
+  <circle cx="521.3" cy="288.9" r="2.6" fill="#C8102E"/>
+  <circle cx="535.8" cy="288.9" r="2.6" fill="#C8102E"/>
+  <circle cx="549.7" cy="283.9" r="2.6" fill="#C8102E"/>
+  <circle cx="550.2" cy="246.1" r="2.6" fill="#C8102E"/>
+  <circle cx="562.8" cy="246.1" r="2.6" fill="#C8102E"/>
+  <circle cx="563.2" cy="246.1" r="2.6" fill="#C8102E"/>
+  <circle cx="577.6" cy="246.1" r="2.6" fill="#C8102E"/>
+  <circle cx="591.6" cy="219.1" r="2.6" fill="#C8102E"/>
+  <line x1="68" y1="340" x2="620" y2="340" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="110.4" y="358" font-size="11" text-anchor="middle" fill="#545454" font-family="'JetBrains Mono', monospace">2023</text>
+  <text x="196.0" y="358" font-size="11" text-anchor="middle" fill="#545454" font-family="'JetBrains Mono', monospace">2024</text>
+  <text x="366.3" y="358" font-size="11" text-anchor="middle" fill="#545454" font-family="'JetBrains Mono', monospace">2025</text>
+  <text x="536.2" y="358" font-size="11" text-anchor="middle" fill="#545454" font-family="'JetBrains Mono', monospace">2026</text>
+  <line x1="577.6" y1="246.1" x2="481.6" y2="188.1" stroke="#C8860E" stroke-width="1.5"/>
+  <text x="473.6" y="182.1" font-size="12" text-anchor="end" font-weight="700" fill="#2a1a0e">$259.14 - 7 independent managers agree</text>
+  <line x1="591.6" y1="102" x2="591.6" y2="340" stroke="#545454" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="591.6" y="374" font-size="11" text-anchor="middle" fill="#545454" font-family="'JetBrains Mono', monospace">bulk ends 2026-04-30</text>
+  <circle cx="605.6" cy="126.5" r="4" fill="none" stroke="#545454" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <text x="579.6" y="122.5" font-size="12" text-anchor="end" font-weight="700" fill="#2a1a0e">$589.01 verified by hand,</text>
+  <text x="579.6" y="137.5" font-size="12" text-anchor="end" fill="#545454">not yet published in bulk</text>
+  <text x="40" y="384" font-size="11" fill="#545454">BlackRock, Capital Group, Coatue, Fidelity, JPMorgan, New York Life, T. Rowe Price</text>
+  <text x="40" y="400" font-size="11" fill="#545454" font-family="'JetBrains Mono', monospace">SOURCE: 428 Anthropic PBC rows - median mark per period end - convergence counted by family</text>
+</svg>
