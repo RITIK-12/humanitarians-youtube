@@ -1,0 +1,32 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="figtitle figdesc" font-family="'Inter', sans-serif">
+  <title id="figtitle">Seven companies, 128 names</title>
+  <desc id="figdesc">Horizontal bars showing how many distinct issuer-name spellings each private company appears under in SEC N-PORT filings. Databricks leads with 51.</desc>
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="20" font-family="'EB Garamond', Georgia, serif" fill="#2a1a0e">Seven companies, 128 names</text>
+  <text x="40" y="64" font-size="13" fill="#545454">Distinct issuer-name spellings per company, 14 quarters of N-PORT filings</text>
+  <text x="206" y="106" font-size="12" fill="#2a1a0e" text-anchor="end">Databricks</text>
+  <rect x="218" y="92" width="396.0" height="20" fill="#C8102E"/>
+  <text x="622.0" y="106" font-size="12" font-family="'JetBrains Mono', monospace" fill="#545454">51</text>
+  <text x="206" y="136" font-size="12" fill="#2a1a0e" text-anchor="end">Space Exploration</text>
+  <rect x="218" y="122" width="217.4" height="20" fill="#2a1a0e"/>
+  <text x="443.4" y="136" font-size="12" font-family="'JetBrains Mono', monospace" fill="#545454">28</text>
+  <text x="206" y="166" font-size="12" fill="#2a1a0e" text-anchor="end">OpenAI Group</text>
+  <rect x="218" y="152" width="178.6" height="20" fill="#2a1a0e"/>
+  <text x="404.6" y="166" font-size="12" font-family="'JetBrains Mono', monospace" fill="#545454">23</text>
+  <text x="206" y="196" font-size="12" fill="#2a1a0e" text-anchor="end">Anduril Industries</text>
+  <rect x="218" y="182" width="85.4" height="20" fill="#2a1a0e"/>
+  <text x="311.4" y="196" font-size="12" font-family="'JetBrains Mono', monospace" fill="#545454">11</text>
+  <text x="206" y="226" font-size="12" fill="#2a1a0e" text-anchor="end">Anthropic</text>
+  <rect x="218" y="212" width="77.6" height="20" fill="#2a1a0e"/>
+  <text x="303.6" y="226" font-size="12" font-family="'JetBrains Mono', monospace" fill="#545454">10</text>
+  <text x="206" y="256" font-size="12" fill="#2a1a0e" text-anchor="end">Cerebras Systems</text>
+  <rect x="218" y="242" width="23.3" height="20" fill="#2a1a0e"/>
+  <text x="249.3" y="256" font-size="12" font-family="'JetBrains Mono', monospace" fill="#545454">3</text>
+  <text x="206" y="286" font-size="12" fill="#2a1a0e" text-anchor="end">Figure AI</text>
+  <rect x="218" y="272" width="15.5" height="20" fill="#2a1a0e"/>
+  <text x="241.5" y="286" font-size="12" font-family="'JetBrains Mono', monospace" fill="#545454">2</text>
+  <line x1="40" y1="314" x2="660" y2="314" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="40" y="338" font-size="13" fill="#2a1a0e">Hiding inside <tspan font-family="'JetBrains Mono', monospace" fill="#C8102E">3,204,853</tspan> distinct issuer names.</text>
+  <text x="40" y="358" font-size="12" fill="#545454">A further 24 spellings belong to watchlisted companies, captured but not published.</text>
+  <text x="40" y="402" font-size="10" fill="#545454" font-family="'JetBrains Mono', monospace">Source: SEC N-PORT bulk data 2023Q1-2026Q2, Level 3 holdings</text>
+</svg>

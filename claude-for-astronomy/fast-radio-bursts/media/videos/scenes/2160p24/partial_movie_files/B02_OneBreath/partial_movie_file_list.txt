@@ -1,0 +1,12 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/3429491395_3385607054_223132457.mp4'
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/1606801221_964688962_1205703174.mp4'
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/1606801221_502969850_423156505.mp4'
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/1606801221_1444852734_2159551917.mp4'
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/1606801221_2637042658_1898100918.mp4'
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/1606801221_2750684358_1852817227.mp4'
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/1606801221_2038227543_3671570085.mp4'
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/1606801221_2958547643_1531267000.mp4'
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/1606801221_2894208724_3980499826.mp4'
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/1606801221_3574564237_512820450.mp4'
+file 'file:D:/study_other/humanitarians-youtube/claude-for-astronomy/fast-radio-bursts/media/videos/scenes/2160p24/partial_movie_files/B02_OneBreath/1606801221_3876467217_1982839634.mp4'

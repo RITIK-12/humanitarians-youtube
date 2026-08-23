@@ -1,0 +1,28 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="figtitle figdesc" font-family="'Inter', sans-serif">
+  <title id="figtitle">It was OpenAI the whole time</title>
+  <desc id="figdesc">Five fund holdings filed under the name OpenAir.com, all priced at 687.6869 a share, next to the OpenAI Series C consensus price of 687.6869 reported by LEI-confirmed filers on the same date.</desc>
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="20" font-family="'EB Garamond', Georgia, serif" fill="#2a1a0e">It was OpenAI the whole time</text>
+  <text x="40" y="64" font-size="13" fill="#545454">A holding labelled 'not one of ours', and the price that reversed it</text>
+  <text x="40" y="104" font-size="11" font-weight="700" fill="#545454" letter-spacing="0.06em">FILED AS</text>
+  <text x="40" y="132" font-size="22" font-family="'JetBrains Mono', monospace" fill="#2a1a0e">OpenAir.com, Series C</text>
+  <text x="40" y="168" font-size="11" font-weight="700" fill="#545454" letter-spacing="0.06em">HOLDER</text>
+  <text x="660" y="168" font-size="11" font-weight="700" fill="#545454" text-anchor="end" letter-spacing="0.06em">PRICE</text>
+  <line x1="40" y1="178" x2="660" y2="178" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="40" y="200" font-size="13" fill="#2a1a0e">BlackRock <tspan fill="#545454" font-size="11">2026-03-31</tspan></text>
+  <text x="660" y="200" font-size="14" font-family="'JetBrains Mono', monospace" fill="#2a1a0e" text-anchor="end">687.6869</text>
+  <text x="40" y="224" font-size="13" fill="#2a1a0e">BlackRock <tspan fill="#545454" font-size="11">2026-03-31</tspan></text>
+  <text x="660" y="224" font-size="14" font-family="'JetBrains Mono', monospace" fill="#2a1a0e" text-anchor="end">687.6869</text>
+  <text x="40" y="248" font-size="13" fill="#2a1a0e">New York Life <tspan fill="#545454" font-size="11">2026-03-31</tspan></text>
+  <text x="660" y="248" font-size="14" font-family="'JetBrains Mono', monospace" fill="#2a1a0e" text-anchor="end">687.6869</text>
+  <text x="40" y="272" font-size="13" fill="#2a1a0e">BlackRock <tspan fill="#545454" font-size="11">2026-04-30</tspan></text>
+  <text x="660" y="272" font-size="14" font-family="'JetBrains Mono', monospace" fill="#2a1a0e" text-anchor="end">687.6869</text>
+  <text x="40" y="296" font-size="13" fill="#2a1a0e">New York Life <tspan fill="#545454" font-size="11">2026-04-30</tspan></text>
+  <text x="660" y="296" font-size="14" font-family="'JetBrains Mono', monospace" fill="#2a1a0e" text-anchor="end">687.6869</text>
+  <line x1="40" y1="316" x2="660" y2="316" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="40" y="342" font-size="13" fill="#C8102E">OpenAI Series C consensus, same date</text>
+  <text x="660" y="342" font-size="14" font-family="'JetBrains Mono', monospace" fill="#C8102E" text-anchor="end">687.6869</text>
+  <line x1="40" y1="352" x2="660" y2="352" stroke="#C8860E" stroke-width="2"/>
+  <text x="40" y="376" font-size="12" fill="#545454">8 holdings from 6 registrants that name OpenAI, or carry its registered identifier, agree to four decimals.</text>
+  <text x="40" y="402" font-size="10" fill="#545454" font-family="'JetBrains Mono', monospace">Source: SEC N-PORT; 5 holdings, 2 fund families, price 687.6869</text>
+</svg>

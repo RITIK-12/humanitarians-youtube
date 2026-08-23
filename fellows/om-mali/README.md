@@ -43,5 +43,6 @@ same persistent voice, same ai-explainer spine each week.)*
 - [2026 08 01 Creating Signal Endpoint](./2026-08-01-Creating-Signal-Endpoint/)
 - [2026 08 08 Verifying Private AI Valuations](./2026-08-08-Verifying-Private-AI-Valuations/) — *week 1. Built with brutalist.art (`ai-explainer` / `claude-hai`), 10 beats, 2:35, 3840×2160. GATE P signed, all 20 FACTCHECK rows confirmed, GATE V clean. The earlier 6-beat static cut is archived at `_previous-build/`.*
 - [2026 08 15 Bulk Ingestion at Scale](./2026-08-15-Bulk-ingestion-at-scale/) — *week 2. 11 beats, 3:00, 3840×2160. GATE P signed, GATE L + GATE V clean, 20 FACTCHECK rows traced (row 16 is derived, not quoted). The three week-2 figures and their SVG sources now live in this folder's `pantry/`, moved out of the Mycroft working tree.*
+- [2026 08 22 Entity Resolution and the Golden Set](./2026-08-22-Entity-resolution-and-the-golden-set/) — *week 4 (there is no week 3 episode). 12 beats, 3:22, 3840×2160. GATE P signed, GATE L + GATE V clean, 20 FACTCHECK rows traced (read 2, 12 and 16). The episode argues against its own author in three places — a precision loss, an approved label overturned, and a limit no threshold fixes — and keeps all three.*
 
 <!-- END BRUTALIST REBUILD GUIDE -->

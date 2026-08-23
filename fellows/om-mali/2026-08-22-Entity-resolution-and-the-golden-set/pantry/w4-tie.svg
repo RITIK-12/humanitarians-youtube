@@ -1,0 +1,25 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="figtitle figdesc" font-family="'Inter', sans-serif">
+  <title id="figtitle">No number separates these four</title>
+  <desc id="figdesc">Four holdings that the matcher scores at exactly 0.80 confidence: one wrong answer and three right ones. Because they share a score, no single threshold can accept the right ones and reject the wrong one.</desc>
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="20" font-family="'EB Garamond', Georgia, serif" fill="#2a1a0e">No number separates these four</text>
+  <text x="40" y="64" font-size="13" fill="#545454">Confidence 0.80 — one wrong answer, three right ones</text>
+  <text x="40" y="108" font-size="11" font-weight="700" fill="#545454" letter-spacing="0.06em">HOLDING</text>
+  <text x="660" y="108" font-size="11" font-weight="700" fill="#545454" text-anchor="end" letter-spacing="0.06em">SCORE</text>
+  <line x1="40" y1="118" x2="660" y2="118" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="40" y="146" font-size="12" font-family="'JetBrains Mono', monospace" fill="#C8102E">OPEN BAY AUTOS AI INC.</text>
+  <text x="40" y="161" font-size="11" fill="#545454">wrong company · 1 holding · read as OpenAI</text>
+  <text x="660" y="150" font-size="16" font-family="'JetBrains Mono', monospace" fill="#C8102E" text-anchor="end">0.80</text>
+  <text x="40" y="186" font-size="12" font-family="'JetBrains Mono', monospace" fill="#2a1a0e">DXYZ SPACEX I LLC</text>
+  <text x="40" y="201" font-size="11" fill="#545454">correct · 7 holdings · read as Space Exploration</text>
+  <text x="660" y="190" font-size="16" font-family="'JetBrains Mono', monospace" fill="#2a1a0e" text-anchor="end">0.80</text>
+  <text x="40" y="226" font-size="12" font-family="'JetBrains Mono', monospace" fill="#2a1a0e">MWAM VC SPACEX-II, LLC</text>
+  <text x="40" y="241" font-size="11" fill="#545454">correct · 8 holdings · read as Space Exploration</text>
+  <text x="660" y="230" font-size="16" font-family="'JetBrains Mono', monospace" fill="#2a1a0e" text-anchor="end">0.80</text>
+  <text x="40" y="266" font-size="12" font-family="'JetBrains Mono', monospace" fill="#2a1a0e">MWAM VC SPACEX-II, LLC</text>
+  <text x="40" y="281" font-size="11" fill="#545454">correct · 1 holding · read as Space Exploration</text>
+  <text x="660" y="270" font-size="16" font-family="'JetBrains Mono', monospace" fill="#2a1a0e" text-anchor="end">0.80</text>
+  <line x1="40" y1="294" x2="660" y2="294" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="40" y="318" font-size="13" fill="#2a1a0e">So the answer is not a cut-off. It is a review band — and it holds four cases a run.</text>
+  <text x="40" y="402" font-size="10" fill="#545454" font-family="'JetBrains Mono', monospace">Source: golden set v1.0.0; deterministic matcher confidence</text>
+</svg>
